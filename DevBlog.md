@@ -6,16 +6,16 @@ Kliendiga kontakti polnud, võtame ühendust temaga 12.06.
 Midagi tähtsamat muidu pole juhtunud täna, alustame tööga ja vaatame kuidas läheb. 
 
 
-### Ksaveri -
- _front-end_ - landing page, päevikud ja blog.
-### Nikita, Adrian -
- _back-end_ - MySQL, API. 
-### Alina - 
- N/A.
-### Aleksandra - 
- _front-end_ - create sign up page, mock-up.
-### Jonas - 
- _front-end_ - create login page. 
+### Ksaveri 
+-_front-end_ - landing page, päevikud ja blog.
+### Nikita, Adrian 
+-_back-end_ - MySQL, API. 
+### Alina 
+- N/A.
+### Aleksandra
+-_front-end_ - create sign up page, mock-up.
+### Jonas 
+-_front-end_ - create login page. 
 
 ## GENERAL:
 Jiras tehtud SCRUM tabel ja jagatud ülesanded esimeseks päevaks. 
