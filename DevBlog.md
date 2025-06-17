@@ -242,3 +242,62 @@ Get the preferred language API.
 Be able to save your language and profile picture with “update” button. 
 Lõpetada forgot password lehti. 
 Home page - kontroll.
+
+
+
+
+
+# 16.06.25 (kuues päev)
+
+Kuues päev läks väga hästi, jõudsime teha palju. 
+Adrian tegeles erroridega iga lehel - vaatas, et nad ei sega meile. Muidu see ülesande on pooleli praeguseks, kuna kõik lehed ei ole veel valmis. Üritas ka teha nii, et 404 not found redirektib login lehele.  
+Ksaveri poolt on lisatud category tags idee lehele, nüüd see on seal nähtav. Lisatud võimalus eemaldada valitud kategooria (näiteks kui see oli valitud kogemata). Idee page on reworked - nüüd autor on alati nähtav (kui anonüüm - siis "Submitted by: Anonymous", adminid ikka näevad kõiki). Viimane asi - kui status "On Vote" - admin saab näha kui palju inimesi olid vastu v poolt. 
+Alina tegeles admin vaatega - "Ideas" nupp oli lisatud home pagil. Lisatud ka võimalus signup lehest minna login lehele. Tõlge work in progress.
+Aleksdandra tegi admin vaates valmis kõik ideede tabeli - seal saab sorteerida ja filtreerida kõik ideed staatuse järgi. Voting lehel - nüüd "view description" töötab. 
+Jonas - terve veebileht, lehed kaustas /a/ folder - kontrollis, et esimene call APIs on /me enne kui ta teeb kõik teised callid ja renderib lehti. Tegeles ka ühe suure headeriga iga lehel, et oleks ühtlane. Logout nupp - kui vajutatud, saadab /v1/oauth/logout requesti. 
+Nikita tegeles back-endi uuendusega ja aitas vahepeal kõigile. 
+Päeva lõppus tekkis mure - pullisime gittist Alina koodi ja tema osa töötas korralikult. Kui pullisime Jonase osa - Alina kood täiesti kadus ära kuna Alina ja Jonas töötasid samal lehel. Õnneks me saime seda korda suht kiiresti. Ja veel üks probleem - meie klient üldse ei vasta meie kirjadele. Asi selles, et me ei saa production stageli minna kuni kliendi poolt on räägitud subdomeeni (tpl.ee) haldajaga. Kuna klient on tpl õpilased üritasime ka kirjutada Merike Saarele. Ootame vastust. 
+
+### Ksaveri - 
+**front-end** - lisas kategooria tag'id idee lehele, nüüd need on nähtavad. Lisas võimaluse eemaldada valitud kategooria (kui see valiti kogemata). Idee leht on ümber tehtud - autor on alati nähtav (anonüümse puhul "Submitted by: Anonymous", adminid näevad alati kõiki). Kui staatus on "On Vote", saab admin näha mitu inimest olid poolt või vastu.
+### Nikita - 
+**back-end/front-end** - tegeles back-endi uuendustega ja aitas teistel.
+### Adrian - 
+**front-end/back-end** - tegeles erroritega igal lehel, kontrollides et need ei segaks tööd. Ülesanne on pooleli, kuna kõik lehed pole veel valmis. Üritas teha nii, et 404 not found suunaks login lehele.
+### Alina - 
+**front-end** - tegeles admin vaatega: Lisas "Ideas" nupu home page'ile. Lisas võimaluse signup lehelt minna login lehele. Tõlge on work in progress.
+### Aleksandra - 
+**front-end** - tegi admin vaates valmis ideede tabeli, kus saab sorteerida ja filtreerida staatuse järgi. Voting lehel nüüd töötab "view description".
+### Jonas - 
+**front-end** - kontrollis kogu veebilehte, lehed kaustas /a/. Kontrollis, et esimene API call on /me enne teiste callide tegemist ja lehtede renderdamist. Muutis headerit igal lehel, et see oleks ühtlane. Logout nupp saadab nüüd /v1/oauth/logout requesti.
+
+
+## GENERAL: 
+
+N/A
+
+
+## FRONT-END:
+
+Parandatud errorite kuvamine lehtedel.
+Lisatud kategooria tag'id ja nende haldamine idee lehel.
+Idee leht ümber tehtud - autorid on nüüd selgelt nähtavad.
+Admin vaates täiustatud ideede tabel (sorteerimine ja filtreerimine).
+Voting lehel töötab nüüd "view description".
+Lehtede struktuur ühtlustatud, headerid ühtlased.
+Logout nupp saadab õige API requesti.
+
+
+## BACK-END:
+Nikita uuendas back-endi ja aitas teistel probleemide lahendamisel.
+
+
+## PLANNED FOR NEXT DAY:
+
+Oodata kliendi vastust subdomeeni kohta.
+Jätkata tõlkimist.
+Veenduda, et kõik lehed töötavad pärast viimaseid muudatusi.
+Kontrollida, et kõik API callid töötavad korrektselt.
+
+
+
