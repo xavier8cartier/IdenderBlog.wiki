@@ -259,17 +259,18 @@ Nikita tegeles back-endi uuendusega ja aitas vahepeal kõigile.
 Päeva lõppus tekkis mure - pullisime gittist Alina koodi ja tema osa töötas korralikult. Kui pullisime Jonase osa - Alina kood täiesti kadus ära kuna Alina ja Jonas töötasid samal lehel. Õnneks me saime seda korda suht kiiresti. Ja veel üks probleem - meie klient üldse ei vasta meie kirjadele. Asi selles, et me ei saa production stageli minna kuni kliendi poolt on räägitud subdomeeni (tpl.ee) haldajaga. Kuna klient on tpl õpilased üritasime ka kirjutada Merike Saarele. Ootame vastust. 
 
 ### Ksaveri - 
-**front-end** - lisas kategooria tag'id idee lehele, nüüd need on nähtavad. Lisas võimaluse eemaldada valitud kategooria (kui see valiti kogemata). Idee leht on ümber tehtud - autor on alati nähtav (anonüümse puhul "Submitted by: Anonymous", adminid näevad alati kõiki). Kui staatus on "On Vote", saab admin näha mitu inimest olid poolt või vastu.
+_front-end_ -
+lisas kategooria tag'id idee lehele, nüüd need on nähtavad. Lisas võimaluse eemaldada valitud kategooria (kui see valiti kogemata). Idee leht on ümber tehtud - autor on alati nähtav (anonüümse puhul "Submitted by: Anonymous", adminid näevad alati kõiki). Kui staatus on "On Vote", saab admin näha mitu inimest olid poolt või vastu.
 ### Nikita - 
-**back-end/front-end** - tegeles back-endi uuendustega ja aitas teistel.
+_back-end/front-end_ - tegeles back-endi uuendustega ja aitas teistel.
 ### Adrian - 
-**front-end/back-end** - tegeles erroritega igal lehel, kontrollides et need ei segaks tööd. Ülesanne on pooleli, kuna kõik lehed pole veel valmis. Üritas teha nii, et 404 not found suunaks login lehele.
+_front-end/back-end_ - tegeles erroritega igal lehel, kontrollides et need ei segaks tööd. Ülesanne on pooleli, kuna kõik lehed pole veel valmis. Üritas teha nii, et 404 not found suunaks login lehele.
 ### Alina - 
-**front-end** - tegeles admin vaatega: Lisas "Ideas" nupu home page'ile. Lisas võimaluse signup lehelt minna login lehele. Tõlge on work in progress.
+_front-end_ - tegeles admin vaatega: Lisas "Ideas" nupu home page'ile. Lisas võimaluse signup lehelt minna login lehele. Tõlge on work in progress.
 ### Aleksandra - 
-**front-end** - tegi admin vaates valmis ideede tabeli, kus saab sorteerida ja filtreerida staatuse järgi. Voting lehel nüüd töötab "view description".
+_front-end_ - tegi admin vaates valmis ideede tabeli, kus saab sorteerida ja filtreerida staatuse järgi. Voting lehel nüüd töötab "view description".
 ### Jonas - 
-**front-end** - kontrollis kogu veebilehte, lehed kaustas /a/. Kontrollis, et esimene API call on /me enne teiste callide tegemist ja lehtede renderdamist. Muutis headerit igal lehel, et see oleks ühtlane. Logout nupp saadab nüüd /v1/oauth/logout requesti.
+_front-end_ - kontrollis kogu veebilehte, lehed kaustas /a/. Kontrollis, et esimene API call on /me enne teiste callide tegemist ja lehtede renderdamist. Muutis headerit igal lehel, et see oleks ühtlane. Logout nupp saadab nüüd /v1/oauth/logout requesti.
 
 
 ## GENERAL: 
@@ -299,5 +300,96 @@ Jätkata tõlkimist.
 Veenduda, et kõik lehed töötavad pärast viimaseid muudatusi.
 Kontrollida, et kõik API callid töötavad korrektselt.
 
+
+
+
+
+17.06.25 (seitsmes päev)
+
+Oh, noh täna me tegime ikka palju asju. Isegi päeva lõppus üritasime juba npm run build teha. Tegime ka korda githubi, nüüd kõikidel on sama build.
+Aleksandra terve päev tegeles admin viewga - tegi users page valmis. Nüüd seal saab näha kõike registreeritud kasutajad. Vajutades mingi useri peale - saame näha kõike ideed mis olid tema poolt loodud. Nüüd ka võimalik vajadusel muuta kasutaja nimi ja eemaldada profiili pilti, kui see on NSFW. Lisatud superadmin scope, superadmin saab anda tava admini juurdepäsuõigused ja tava admin ei saa eemaldada õigused superadminilt. Need funktsioonid töötavad. 
+Jonas tegi valmis nuppu "all users", et minna see lehele mida tegi Aleksandra. All users ja All ideas nuppud lisatud dropdown menuule (admin view).  Eemaldatud "Return to home" nupp dropdown menuust. Nüüd kui user soovib minna pealehele - vajutab "IDENDER" nuppu lehe keskel üleval. News block nüüd väiksem. 
+Ksaveri tegeles cssiga - nüüd login ja signup lehed on samasuguse disainiga. Kui kasutaja vajutab "login" nuppule - enne kui tuleb vastus APIst tekkis loading ring mis näitab kasutajale, et uuesi vajutama "login" nuppu ta ei pea. "Voting" lehel kasutaja ja admin vaates nüüd nähtav kes tegi uut ideed ja category tags ka nähtavad (juhul kui oli valitud Anonymous - tava user näeb Anonymous ja admin ikka saab idee kaudu näha kes seda tegi). Header iga lehel nüüd on samasugune.
+Alina üritas lõpetada tõlget, aga kuna ta pidi ootama meid - see on ikka pooleli. Usun, et homme saab valmis. Tehtud korda tõlge forgot password ja reset password lehtedel. 
+Nikita aitas kõigile ja tegi ümber API meie vajadustele. 
+Adrian oli haige. 
+
+Verceli kaudu üritasime npm run buildi teha, aga seal tekkis päris mitu errori. Õnneks Nikita õhtul tegi seda korda. Homme plaanis muuta kõik ip-aadressid. 
+
+Front-end: https://idender-staging.services.nvassiljev.com/
+Back-end: https://api-staging.idender.services.nvassiljev.com/
+Database: https://phpmyadmin.idender.services.nvassiljev.com/phpmyadmin/
+
+Need on need mida nüüd kasutame productionis. 
+
+Kuna klient (õpilane ei vastanud, kirjutasime Merike Saarele ja ta vastas suht kiiresti, aga kasut kahjuks väga polnud. Mure selles, et...ma pigem pastein siia kirja:
+
+"Tere, Ksaveri!
+Õpilastel on koolivaheaeg, seega ongi neid raske tabada.
+palun suhtle nendes küsimustes meie infojuhiga: Jaak.Valgevali@tpl.edu.ee
+
+Kui kirja teel selgusele ei saa, saame sel nädalal koolis kokku.
+meie domeen on tpl.edu.ee, äkki saab ka selle äpi majutuse sinna panna, siis pole püsimakset vaja? (EDU.EE)
+
+Tervitades,
+Merike"
+
+
+"Tere, 
+
+Asi selles, et kuna meil praegu väga aktiivselt käib arendus me ei saa kuidagi kooli tulla. Oleme ülikoolis 9-16 ja lisaks sellele oma asjad ka. 
+Jaakile ma varem olen kirjutanud ja ta ei vastanud mu kirjale. Me saame kogu projekti ümbertõsta [edu.ee](http://edu.ee/) domeenile ainult juhul kui domeeni haldaja seda lubab (me ei tea kes see haldaja on, aga loogika järgi see peab olema Haridus- ja Teadusministeerium). Te peate nendega juba suhtlema selles osas. Kui nemad lubavad siis äkki domeeni hostingu eest ei pea midagi maksma, aga kui see kogu asi ei õnnestu me saame paigaldada rakendust [idender.ee](http://idender.ee/) domeenile ja see hakkab maksma umbes 11,01€ aastas + back-endi serveri API hosting 8,60€ kuus. Front-endi hosting on õnneks tasuta. API hosting see [edu.ee](http://edu.ee/) domeeni puhul ikka tasuline. 
+Nikita Vassiljev juba tasus 8,60€ API hostingu eest. 
+Kui see sobib - me ettevalmistame väike juhendi kuidas ja kuhu te peate maksma tulevikus kui me anname üle."
+
+"Tere!
+Domeenidega tegeleb Jaak Valgeväli, palun kontakteeru.
+Ta on asjast teadlik ning vastab.
+
+Tervitades,
+Merike"
+
+Kirjutasime Jaakile kuigi on raudne tunne, et ta ei vasta. It is what it is.
+
+
+### Aleksandra - 
+_front-end_- lõpetas admin view’s Users page’i: Näeb kõiki registreeritud kasutajaid. Vajutades kasutajale, näeb tema loodud ideid. Võimalik muuta kasutaja nime ja eemaldada NSFW profiilipilt. Lisatud superadmin õigused – superadmin saab anda tavaadminile õigused, aga tavaadmin ei saa superadmini õigusi eemaldada.
+
+### Jonas - 
+_front-end_ – tegi valmis "All Users" nupu, mis suunab Aleksandra loodud lehele. "All Users" ja "All Ideas" nupud lisatud dropdown menüüsse (admin view). Eemaldatud "Return to Home" nupp dropdown’ist – nüüd saab avalehele minna "IDENDER" nupuga (lehe ülaosas). News block väiksemaks tehtud.
+
+### Ksaveri -
+_front-end_ – parandas CSS-i: Login ja Signup lehed on nüüd sama disainiga. Loading ring enne API vastust (et kasutaja ei vajutaks login nuppu korduvalt). Voting lehel nüüd nähtav, kes idee tegi (anonüümse puhul näeb admin ikka tõelist autorit). Kategooria tag’id nüüd nähtavad. Header ühtlane kõikidel lehtedel.
+
+### Alina -
+_front-end_ – üritas lõpetada tõlke, aga pidi ootama teisi (eeldus, et homme saab valmis). Parandatud forgot password ja reset password lehtede tõlked.
+
+### Nikita -
+_back-end_ – aitas kõigil ja muutis API-d vastavalt meie vajadustele.
+
+### Adrian -
+Haige (ei osalenud täna).
+
+
+## GENERAL:
+N/A
+
+## FRONT-END:
+
+Admin view täiendused (kasutajate haldus, superadmin õigused).
+UI parandused (dropdown menüü, news block väiksem, ühtlane disain).
+Voting lehe täiendused (autorite näitamine, kategooriad).
+Tõlked (forgot/reset password lehed pooleli, homme lõpetatakse).
+
+## BACK-END:
+
+API ümberehitus vastavalt uutele vajadustele.
+
+
+PLANNED FOR NEXT DAY:
+
+Lõpetada tõlked.
+Oodata Jaagi vastust domeeni kohta.
+Veenduda, et build töötab korrektselt.
 
 
