@@ -349,7 +349,7 @@ Ta on asjast teadlik ning vastab.
 Tervitades,
 Merike"
 
-Kirjutasime Jaakile kuigi on raudne tunne, et ta ei vasta. It is what it is.
+Kirjutasime Jaakile kuigi on tunne, et ta ei vasta. It is what it is.
 
 
 ### Aleksandra - 
@@ -391,5 +391,69 @@ PLANNED FOR NEXT DAY:
 Lõpetada tõlked.
 Oodata Jaagi vastust domeeni kohta.
 Veenduda, et build töötab korrektselt.
+
+
+
+
+
+# 18.06.25 (kaheksas päev)
+
+Täna ei saa väga palju kirja panna, kuna mina (Ksaveri, kes tegeleb see blogiga) olin haige ja ei saanud osaleda, õnneks Nikita kirjeldas millega meie meeskond täna tegeles. 
+Eile Nikita tõstsis terve koodi uue aadressile (see sama https://idender-staging.services.nvassiljev.com/) ja täna tekkis mure kõikidel - rakendus ei läinud tööle - Nikita ja Adrian tegelesid palju back-endiga ja teised ei saanudki midagi teha see tõttu. Küll aga nemad parandasid back-endi ja nüüd kõik toimib. Alina tegeles jälle tõlkega, Aleksandra ja Jonas tegelesid cssgiga ja disainiga. Homme on meie viimane päev, kui me saame midagi teostada ja muuta, kuna reedel juba toimub kaitsmine. 
+
+## Hea üllatus - Jaak Valgeväli vastas! 
+Aga tema vastus ei olnud just see mida me ootasime. 
+
+## Siin on kirjad: 
+
+
+"Tere
+
+
+Ma pole siiani aru saanud, mis on see toode, mida meile pakute.
+
+
+Et selguse jõuda on tarvis kokku saada. Lisaks minule on kindlasti vaja, et kokkusaamisel osaleks ka direktor. 
+
+
+Kuna kooliaasta on kohe läbi ja ees puhkused, pole selleks palju aega jäänud. Samas on kooli lõpp eriti direktoril väga kiire aeg. Esmalt proovime leida talle sobiva aja. Kui see teada, tuleb teistel oma plaanid selle järgi seada.
+
+
+Lugupidamisega
+
+Jaak Valgeväli"
+
+
+## Ja siin on meie vastus: 
+
+"Tere, 
+
+Merike Saar on kindlasti kursis. 
+Me arendame praegu rakendust mis aitab õpilastele rohkem osaleda kooli elus. 
+Põhimõtteliselt see on rakendus (veebipõhine), kus iga õpilane/õpetaja/koolitöötaja saab registreerida ja jagada oma mõtted/ideed, et kuidas kooli elu teha paremaks ja põnevamaks. 
+
+Näiteks, õpilane loob endale kontot (sign up käib emaili kaudu, ja ainult @[tpl.edu.ee](http://tpl.edu.ee/) aadressi lõppuga), ja avaldab oma idee teha natuke rohkem aega söögipausiks. Idee läheb hääletamisele ja teised õpilased panevad “like” või “dislike”. Kui piisav arv inimesi hääletab poolt - läheb idee kooli juhtkonna arutlusele. Koolijuhtkond teeb lõpliku otsuse. 
+
+Oleme TLÜ tudengid digitehnoloogia instituudist ja see on meie suveprojekt. 
+
+Kutsume Teid, direktori ja Meriket sellel reedel (20.06) vaadata projekti kaitsmist. Kaitsmised algavad ca 10:30 A402 (astra maja, 4 korrus)  ja just meie kaitsmine peaks algama 11:00. Muidu võimalik tulla ka varem - 9:00 (A303, astra maja, 3 korrus). Meie kursusekaaslased ja DTI õppejõud/töötajad tulevad vaatama kuidas ja mis asi on iga meeskonnal arendatud. Meid on 8 meeskonna ja iga ühel on oma huvitav projekt. 
+Saate tutvuda meiega ja rakendusega. 
+
+Aga kui see aeg ei sobi Teile me ikka peame osalema kaitsmisel. Homme meil on viimane arenduse päev, ehk me kahjuks kuidagi ei saa teiega kokkusaada.  Me teeme valmis kogu dokumentatsiooni, juhendi jne ja saadame teile. Kui te otsustate, et see Teile sobib ja soovite ühendada meie rakendust oma subdomeeniga/domeeniga ([tpl.edu.ee](http://tpl.edu.ee/)) - me aitame sellega. Kui ei soovi - noh, pole hullu, kogu arendus on väga hea ja suur kogemus meie jaoks. 
+
+
+Lugupidamisega, 
+
+Ksaveri Petrov" 
+
+
+Nüüd ootame. Loodame, et keegi nendest saab tulla reedel. 
+
+
+
+## PLANNED FOR NEXT DAY:
+
+Testimine, dokumentatsiooni ettevalmistus ja front-endile viimane lihv anda. 
+
 
 
