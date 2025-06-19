@@ -37,3 +37,16 @@ Muidugi, mis oleks üks päev ilma CORSita - jälle tekkis probleem sellega, see
 Teine asi oli idee staatuse muutmise parandamine - varem sai muuta ükskõik mis statuusse, aga nüüd see on loogiline. Näiteks: kui idee on lihtsalt loodud, siis saab valida ainult “On Voting” või “Declined”. Ja kui juba on hääletamisel, siis saab liikuda edasi jne.
 Tegime ka suure muudatuse front-endis - nüüd kõik autentitud lehed on eraldi [lang] kaustas ja igal lehel on oma selge nimi. See aitab struktuuri paremini mõista ja orienteeruda.
 Aleksandra tegeles täna “forgot password” lehega - seal oli API poolel probleem, Nikita vist tegi seda korda, aga Aleksandra ei jõudnud lõpetada. Ütlen ausalt, et olen väsinud, kuna viimased 8 päevad ma magan vähe ja olen väga väsinud. Nädalasees projekt, nädalavahetusel töö 12t. Magada palju ei saa. Uff, esimene asi mida ma teen kui kogu projekt lõppeb - magan 14 tundi järjest.
+
+## 16.06.25 (kuues päev)
+Täna oli jälle üks produktiivne päev! Adrian kontrollis vead kõikidel lehtedel, et need ei segaks tööd. Ksaveri lisas kategooria tag’id idee lehele ja parandas autorite kuvamist (sh anonüümsete puhul). Alina töötas admin vaatega, lisades "Ideas" nupu avalehele ja võimaluse signup lehelt login lehele minna. Aleksandra lõpetas admin vaates ideede tabeli, kus saab filtreerida staatuse järgi. Jonas parandas headerit ja logout nuppu, mis nüüd saadab õige API päringu. Nikita uuendas back-endi. Kliendiga ei suutnud ühendust saada, kirjutasime Merike Saarele. Kogu "suhtlus" kliendiga on nii kaugele läinud, et isegi ei tea kuidas me anname üle meie rakendust. 
+
+## 17.06.25 (seitsmes päev)
+Aleksandra lõpetas admin view’s kasutajate lehe, kus saab hallata õigusi ja näha ideid. Jonas lisas "All Users" ja "All Ideas" nupud dropdown’i, muutis avalehe uudiste blokki väiksemaks. Mina parandasin CSS-i (login/signup lehed ühtlaseks), lisasin loading ringi. Alina töötas tõlketega, Nikita aitas APIga. Adrian oli haige. Vercelis tekkisid buildi vead, aga Nikita parandas need. Jaak Valgeväli vastas lõpuks, aga kokkusaamise aega pole veel.
+
+## 18.06.25 (kaheksas päev)
+Mind polnud kohal (haigus), aga Nikita kirjeldas: back-endis olid tõrked, mis parandati. Alina jätkas tõlkimist, Aleksandra ja Jonas viimistlesid disaini. Jaak soovib kokkusaamist direktoriga, aga aeg on kitsas. Kirjutasime talle, et tutvuda rakendusega reedel kaitsmisel. Rohkem selle päeva kohta ei saagi midagi kirjutada.
+
+## 19.06.25 (üheksas päev)
+Täna tegelesin ainult dokumentatsiooniga – väga väsinud. Pärast ka vaja teha presentatsiooni homseks. Projekt on peaaegu valmis, loodan, et kõik läheb hästi! Tuli ka vastus Jaakilt - mitte keegi nendest ei saa tulla. Nendel koolis on lõpuaktus. 
+Ausalt öeldes - see päeviku kirjutamine minu jaoks on kõige raskem asi, magan vähe, töötan ja ei jaksa ka oma mõtted kirja panna korralikult. 
