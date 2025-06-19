@@ -455,7 +455,7 @@ Nüüd ootame. Loodame, et keegi nendest saab tulla reedel.
 
 Testimine, dokumentatsiooni ettevalmistus ja front-endile viimane lihv anda. 
 
-19.06.25 (üheksas päev)
+# 19.06.25 (üheksas päev)
 
 Täna oli viimane arenduse päev. Ksaveri tegeles terve päev dokumentatsiooniga. Jonas ja Aleksandra tegid kasutusjuhendi. Alina lõpetas tõlgega, css - borderid tehtud korda televoni vaates, ideas[id] kommentaari bug fix, IDENDERI logo muudetud (nüüd seal prantuse lippu värvid). Nikita aitas Alinale. Adrian ja Nikita - users page (admin view) bug fixes, useri block ja unblock, superadmin, õiguste üleadmine. 
 
