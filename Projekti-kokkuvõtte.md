@@ -67,16 +67,16 @@ Kõigepealt tugevdasin tehnilisi oskusi: õppisin sulpsti API-sid ehitama, nii e
 
 ## Iga panuse kohta
 
-### Nikita - 23%
+### Nikita - 26%
 **Rollid:** Backend-arendus, teiste abistamine, osa frontend’ist, testimine.
 **Ülesanded:** MySQL seadistamine, OAuth endpoint, API baasiga ühendamine, mitmete endpoint’ide loomine (voting, user ideas, unustatud parool jne), CORS parandamine, teistele (Alina, Aleksandra) API abistamine.
 **Lisaks:** Lahendas Verceli deploy probleemid, uuendas backend’i, toetas aktiivselt meeskonda.
 
-### Aleksandra - 20%
+### Aleksandra - 17%
 **Rollid:** Frontend, API testimine, testimine.
 **Ülesanded:** Andmete fetchimine API-st, Voting leht, "Forgot Password" leht, isLoading state, admini "Ideas" tabel, "Users" leht superadmin-funktsioonidega.
 
-### Alina - 10%
+### Alina - 15%
 **Rollid:** Frontend, testimine, tõlkimine.
 **Ülesanded:** Login/Signup lehed, OTP-leht, "My Ideas" leht, tõlkimine (My Profile, Header, Forgot/Reset Password), admini funktsionaalsus (all ideas nupp).
 
@@ -85,7 +85,7 @@ Kõigepealt tugevdasin tehnilisi oskusi: õppisin sulpsti API-sid ehitama, nii e
 **Ülesanded:** Login leht, Home leht, "My Ideas" (klõpsuga üleminek), globaalne header, logout, nupud (Voting, Users), CSS-optimeerimine.
 **Lisaks:** Aktiivselt osales, kuid panus keskendub frontend’ile.
 
-### Ksaveri - 22%
+### Ksaveri - 17%
 **Rollid:** Koordineerija (jagas ülesandeid, jälgis arendust), kliendiga suhtlemine, frontend-arendus, testimine, peaaegu kogu dokumentatsiooni autor (välja arvatud kasutusjuhend.md).
 **Ülesanded:** Landing page loomine, "New Idea" vorm, "ideas/:id" lehe arendus (kommentaaride, staatuste, admin-funktsioonidega), vigade parandamine (kommentaarid, kategooriad), CSS-optimeerimine.
 **Lisaks:** Aktiivselt osales kliendi ja Merike Saariga suhtlemises, püüdis lahendada domeeniprobleemi, kirjutas blogi.
