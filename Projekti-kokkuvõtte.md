@@ -17,7 +17,7 @@ Admini paneel kasutajate, ideede ja kommentaaride haldamiseks. Superadmini õigu
 
 ### 4. Deploy
 
-Projekt ajutisel domeenil: idender-staging.services.nvassiljev.com. Kliendile (TPL) üleandmiseks dokumentatsioon.
+Projekt ajutisel domeenil: idender-staging.services.nvassiljev.com.
 
 
 ## Iga meeskonna liige kokkuvõtte
