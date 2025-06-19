@@ -110,4 +110,4 @@ Kõigepealt tugevdasin tehnilisi oskusi: õppisin sulpsti API-sid ehitama, nii e
 ### [Interaktsiooni disain dokument.docx](https://github.com/user-attachments/files/20816395/POHITOO.docx)
 ### [Kasutusjuhend](https://github.com/nvassiljev-tlu/idender-frontend/wiki)
 ### [Projekti README.MD](https://github.com/nvassiljev-tlu/idender-frontend/blob/main/README.md)
-### Testimine oli manuaalne - iga üks läks oma telefoniga rakenduse aadressile ja me kõik üritasime väga aktiivselt kasutada kõik funktsioonid. Kõik töötas nii nagu ta peab. 
+### Testimine oli API osas Postmani kaudu ja manuaalne - iga üks läks oma telefoniga rakenduse aadressile ja me kõik üritasime väga aktiivselt kasutada kõik funktsioonid. Kõik töötas nii nagu ta peab. 
