@@ -30,8 +30,9 @@ Kaugtöö (Testimine): Eemalt testiti eelmisel päeval loodud vigade suunamissü
 Administraatori õigused ja rollide süsteem (Scopes): Rakendati kasutajarollid: tavakasutaja (user), administraator (admin), ülemadministraator (superadmin). Kehtestati õiguste süsteem (Scopes). Testiti turvalisust. Vastutustunne oli märgatav, kuid väljakutsed andsid tõuke sügavamale arendusoskusele. Meeskondlik koostöö oli sujuv.
 
 ## 9 päev
+Täna lõpetasin kõik jäänud ülesanded. Aega oli vähe, nii et töötasime kiiresti. Parandasime mitu viga, millest võttis palju aega. Testisime rakendust läbi arvutide ja leidsime probleemi veebilehel. See ka parandati.  
 
-
+Alustasime esitluse koostamist, kus selgitame põhifunktsioone. Päev oli pingeline, kuid kõik vajalik tehtud.
 
 
 
