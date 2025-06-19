@@ -96,6 +96,9 @@ Kõigepealt tugevdasin tehnilisi oskusi: õppisin sulpsti API-sid ehitama, nii e
 **Lisaks:** Vigadega tegelemine on oluline, kuid ei hõlma kogu projekti.
  
 
+## Järgmise aasta üliõpilastele
+Üritage suhelda kliendiga nii palju kui võimalik. Pange paika plaan ja ei anna alla! Te saate sellega hakkama!
+
 
 ## Links
 ### Front-end: https://idender-staging.services.nvassiljev.com/
