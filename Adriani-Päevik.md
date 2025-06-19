@@ -16,6 +16,22 @@ Veebilehe efektiivsus: Optimeerisime päringuid ja vahemällu salvestamist, et k
 Testimine läbitud: Kodulehe osa, mis sõltub meie API-st, on edukalt läbinud integreerimise testid. 
 
 ## 4 päev
+Täna tegelesime keele valikuga, töö keskendus back-endi osale. Töötasime lehe keelevahetus funktsionaalsusega (frontend). Implementeerime keele lüliti komponendid. Oli integreeritud tõlke laadimine valitud keele alusel. Mitmekeelsuse (i18n) frontend implementeerimine. Rakendatud reageerimisvõime oli ka tehtud. UI uuendab koheselt peale keelemuutust. Päev nõudis suurt keskendumist. Mitmekeelsuse rakendamine osutus keerukaks, tekkis mitu tehnilist probleemi. Tundus pinget, kuid väljakutsed aitasid praktiliste oskuste süvendamisel ja andsid tugeva õpihuvituse.
+## 5 päev 
+Backendi testimine, andmebaasi laiendamine, frontendi fookus: estiti tagarakenduse põhiprotsesse. Laiendati kasutajate tabelit keele eelistuste väljaga (preferred_language). Töö keskendus frontendile. Päeva jooksul valitses konstruktiivne ja toetav õhkkond. Ühine eesmärk ja selged ülesanded soodustasid edenemist.
+
+## 6 päev
+Kujundus (CSS), vigade töötlemine, ümbersuunamised: Alustati lehe visuaalse kujundusega (CSS). Parandati vigu. Lisati vealehed (404, 403, 500) ja suunamiste loogika. Päev oli mahukas. Disaini detailid ja veahalduse keerukus nõudsid tähelepanu. Raskused tõid kaasahaarava väljakutse, mis süvendas probleemilahendusoskust.
+
+## 7 päev
+Kaugtöö (Testimine): Eemalt testiti eelmisel päeval loodud vigade suunamissüsteemi. Töö eemalt ei olnud väga produktiivne, võrreldes teiste päevadega. Aga mul õnnestus panustada projekti, kontrollides süsteemi stabiilsust.
+
+## 8 päev
+Administraatori õigused ja rollide süsteem (Scopes): Rakendati kasutajarollid: tavakasutaja (user), administraator (admin), ülemadministraator (superadmin). Kehtestati õiguste süsteem (Scopes). Testiti turvalisust. Vastutustunne oli märgatav, kuid väljakutsed andsid tõuke sügavamale arendusoskusele. Meeskondlik koostöö oli sujuv.
+
+## 9 päev
+
+
 
 
 
