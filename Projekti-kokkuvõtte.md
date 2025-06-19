@@ -68,12 +68,12 @@ Kõigepealt tugevdasin tehnilisi oskusi: õppisin sulpsti API-sid ehitama, nii e
 ## Iga panuse kohta
 
 ### Nikita - 23%
-**Rollid:** Backend-arendus, teiste abistamine, osa frontend’ist.
+**Rollid:** Backend-arendus, teiste abistamine, osa frontend’ist, testimine.
 **Ülesanded:** MySQL seadistamine, OAuth endpoint, API baasiga ühendamine, mitmete endpoint’ide loomine (voting, user ideas, unustatud parool jne), CORS parandamine, teistele (Alina, Aleksandra) API abistamine.
 **Lisaks:** Lahendas Verceli deploy probleemid, uuendas backend’i, toetas aktiivselt meeskonda.
 
 ### Aleksandra - 20%
-**Rollid:** Frontend, API testimine.
+**Rollid:** Frontend, API testimine, testimine.
 **Ülesanded:** Andmete fetchimine API-st, Voting leht, "Forgot Password" leht, isLoading state, admini "Ideas" tabel, "Users" leht superadmin-funktsioonidega.
 
 ### Alina - 10%
@@ -81,17 +81,17 @@ Kõigepealt tugevdasin tehnilisi oskusi: õppisin sulpsti API-sid ehitama, nii e
 **Ülesanded:** Login/Signup lehed, OTP-leht, "My Ideas" leht, tõlkimine (My Profile, Header, Forgot/Reset Password), admini funktsionaalsus (all ideas nupp).
 
 ### Jonas - 13%
-**Rollid:** Frontend.
+**Rollid:** Frontend, testimine.
 **Ülesanded:** Login leht, Home leht, "My Ideas" (klõpsuga üleminek), globaalne header, logout, nupud (Voting, Users), CSS-optimeerimine.
 **Lisaks:** Aktiivselt osales, kuid panus keskendub frontend’ile.
 
 ### Ksaveri - 22%
-**Rollid:** Koordineerija (jagas ülesandeid, jälgis arendust), kliendiga suhtlemine, frontend-arendus, peaaegu kogu dokumentatsiooni autor (välja arvatud kasutusjuhend.md).
+**Rollid:** Koordineerija (jagas ülesandeid, jälgis arendust), kliendiga suhtlemine, frontend-arendus, testimine, peaaegu kogu dokumentatsiooni autor (välja arvatud kasutusjuhend.md).
 **Ülesanded:** Landing page loomine, "New Idea" vorm, "ideas/:id" lehe arendus (kommentaaride, staatuste, admin-funktsioonidega), vigade parandamine (kommentaarid, kategooriad), CSS-optimeerimine.
 **Lisaks:** Aktiivselt osales kliendi ja Merike Saariga suhtlemises, püüdis lahendada domeeniprobleemi, kirjutas blogi.
 
 ### Adrian - 12%
-**Rollid:** Backend ja frontend, vigade kõrvaldamine.
+**Rollid:** Backend ja frontend, vigade kõrvaldamine, testimine.
 **Ülesanded:** Abi MySQL-i ja API-ga, [lang] struktuuri seadistamine, lehtede vigade parandamine, 404-lehe arendus, Ksaveri abistamine.
 **Lisaks:** Vigadega tegelemine on oluline, kuid ei hõlma kogu projekti.
  
